@@ -4,4 +4,7 @@
 
 ---
 
-#### Prompts passo a passo para a construção e evolução do app
+#### Prompts
+
+> **Prompt 2026-03-08 12:12**
+>> 1. Criar o arquivo index.html com o cabeçalho "Login Google" separado por uma linha divisória
